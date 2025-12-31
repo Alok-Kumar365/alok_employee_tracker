@@ -1,0 +1,1 @@
+mysql -u root -p < database/create_tables.sql
